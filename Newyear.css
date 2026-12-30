@@ -197,7 +197,22 @@ h1 {
     animation: girna 4s linear forwards;
     pointer-events: none;
 }
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
 
+.whatsapp-btn:hover {
+    background: #128C7E;
+    transform: scale(1.05);
+}
+/*
 #shareBtn{
     margin-top: 10px;
     padding: 8px 20px;
@@ -212,7 +227,7 @@ h1 {
 #shareBtn:hover{
     background: #1eb856;
 
-}
+}*/
 
 
 
