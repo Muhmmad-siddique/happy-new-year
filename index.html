@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Newyear.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Great+vibes&family=Poppins:wght@300;400;600&display=swap">
+    <title>Midnight Countdown - Happy New Year</title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">🕐 MIDNIGHT<small>COUNTDOWN</small></div>
+        <ul>
+            <li>
+                <a href="#" class="active">Home</a>
+                <a href="#">Countdown</a>
+                <a href="#">Fireworks</a>
+                <a href="#">Gallery</a>
+                <a href="#">About</a>
+            </li>
+        </ul>
+        <button class="share">Share the Magic ↗</button>
+    </nav>
+    <p class="small">- THE COUNTDOWN IS ON -</p>
+    <h1>Happy New Year</h1>
+    <div class="year">2027</div>
+    <p class="Magic">-The Magic Begins In -</p>
+    <button id="shareBtn"> Whatsapp share</button>
+    <br><br>
+    <!--for timer-->
+    <div class="timer">
+        <div class="box"><span id="days">00</span>
+            <p>DAYS</p>
+        </div>
+        <div class="dots">:</div>
+        <div class="box"><span id="hours">00</span>
+            <p>HOURS</p>
+        </div>
+        <div class="dots">:</div>
+        <div class="box"><span id="minutes">00</span>
+            <p>MINUTES</p>
+        </div>
+        <div class="dots">:</div>
+        <div class="box glow"><span id="seconds">00</span>
+            <p>SECONDS</p>
+        </div>
+
+    </div>
+    <!--for button-->
+    <button class="btn">Get Ready to Celeberate ➡</button>
+    <p class="date">December 31,2026 . 11:59 PM . Let's Welcome 2027 together</p>
+
+    <!--for scripting-->
+
+    <script>
+        const target = new Date("2027-01-01T00:00:00");
+        function celeberate() {
+            document.querySelector("h1").classList.add("celebrate");
+            const emojis = ["🧡", "😜", "✨", "😊"];
+            setInterval(function () {
+                const el = document.createElement("div");
+                el.className = "fall";
+                el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                el.style.left = Math.random() * 100 + "vw";
+                document.body.appendChild(el);
+                setTimeout(function () {
+                    el.remove();
+                }, 4000);
+
+            }, 200);
+        }
+
+        function updateTimer() {
+            const diff = target - new Date().getTime();
+            if (diff <= 0) {
+                document.querySelector("h1").textContent = "Happy New Year";
+                celeberate();
+                //celeberate ik funcation hay ager isy call kry gay tu wo emojies barsa day ga
+
+                return;
+            }
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(diff / (1000 * 60 * 60)) % 24;
+            const minutes = Math.floor(diff / (1000 * 60)) % 60;
+            const seconds = Math.floor(diff / 1000) % 60;
+
+
+            document.getElementById("days").textContent = String(days).padStart(2, "0");
+            document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+            document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+            document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+
+        }
+        updateTimer();
+        setInterval(updateTimer, 1000);
+
+
+
+        document.getElementById("shareBtn").addEventListener("click", function () {
+            const text = "Maine New Year Countdown banaya hai, dekho kab 2027 ata hai: " + window.location.href;
+            window.open("https://waatsapp.me/?text=" + encodeURIComponent(text));
+        });
+    </script>
+
+</body>
+
+</html>

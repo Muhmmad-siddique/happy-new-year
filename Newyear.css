@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+    min-height: 100vh;
+    color: #fff;
+    text-align: center;
+    overflow: hidden;
+    background: radial-gradient(circle at top, #12244d 0%, #050b1f 55%, #02040d 100%);
+}
+
+/* sitaare */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #ffd97a, transparent),
+        radial-gradient(2px 2px at 80% 15%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 30% 60%, #ffd97a, transparent),
+        radial-gradient(2px 2px at 65% 40%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 90% 70%, #ffd97a, transparent),
+        radial-gradient(2px 2px at 45% 10%, #fff, transparent);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #e8c476;
+    letter-spacing: 3px;
+    font-weight: 600;
+    text-align: left;
+
+}
+
+.logo small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+
+}
+
+nav a:hover,
+nav a.active {
+    color: #e8c476;
+    border-bottom: 2px solid #e8c476;
+    padding-bottom: 4px;
+}
+
+.share {
+    border: 1px solid #e8c476;
+    color: #e8c476;
+    background: transparent;
+    padding: 8px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.share:hover {
+    background: #e8c476;
+    color: #050b1f;
+
+}
+
+.small {
+    letter-spacing: 5px;
+    color: #e8c476;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: clamp(55px, 10vw, 110px);
+    line-height: 1.1;
+    margin-top: 10px;
+    background: linear-gradient(#fff3c4, #e8c476, #b8862e);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.year {
+    font-size: clamp(50px, 9vw, 95px);
+    letter-spacing: 8px;
+    color: #e8c476;
+    font-weight: 300;
+
+}
+
+.magic {
+    margin: 15px 0 30px;
+    color: #d9d9d9;
+    font-weight: 300;
+
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 0 15px;
+}
+
+.box {
+    width: 150px;
+    padding: 25px 0 18px;
+    border: 1px solid rgba(232, 196, 118, .6);
+    border-radius: 14px;
+    background: rgba(10, 20, 45, .75);
+    box-shadow: 0 0 25px rgba(232, 196, 118, .15);
+}
+
+.box.glow {
+    box-shadow: 0 0 35px rgba(232, 196, 118, .55);
+    border-color: #e8c476;
+
+}
+
+.box span {
+    font-size: 62px;
+    font-weight: 300;
+    display: block;
+    line-height: 1;
+
+}
+
+.box p {
+    letter-spacing: 3px;
+    font-size: 12px;
+    color: #e8c476;
+    margin-top: 10px;
+
+}
+
+.dots {
+    font-size: 40px;
+    color: #e8c476;
+}
+
+.btn {
+    margin-top: 40px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 14px 34px;
+    border-radius: 30px;
+    color: #3a2a05;
+    font-weight: 600;
+    background: linear-gradient(#ffe9a8, #e8c476);
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.date {
+    margin: 22px 0 40px;
+    font-size: 13px;
+    color: #cfcfcf;
+    font-weight: 300;
+}
+
+.fall {
+    position: fixed;
+    top: -50px;
+    font-size: 40px;
+    animation: girna 4s linear forwards;
+    pointer-events: none;
+}
+
+#shareBtn{
+    margin-top: 10px;
+    padding: 8px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50px;
+    background: #25D366;
+    color: white;
+    cursor: pointer;
+}
+
+#shareBtn:hover{
+    background: #1eb856;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes girna {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+h1.celebrate {
+    animation: bara 1s ease infinite alternate;
+
+}
+
+@keyframes bara {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.12);
+    }
+}
+
+
+
+@media (max-width:600px) {
+    nav {
+        justify-content: center;
+    }
+
+    .box {
+        width: 72px;
+        padding: 16px 0 12px;
+    }
+
+    .box span {
+        font-size: 34px;
+
+    }
+
+    .dots {
+        display: none;
+    }
+}
