@@ -12,7 +12,7 @@ body {
     text-align: center;
     overflow: hidden;
     background: radial-gradient(circle at top, #12244d 0%, #050b1f 55%, #02040d 100%);
-}
+} 
 
 /* sitaare */
 body::before {
@@ -247,6 +247,28 @@ footer {
   text-align: center;
   padding: 20px 16px 28px;
   font-size: 14px;
+}
+/* ===== Sizing ===== */
+@media (max-width: 600px) {
+  /* Get Ready chhota aur saaf */
+  h2, .subtitle, .get-ready {
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin: 6px 0;
+  }
+
+  h1 { font-size: 30px; }
+
+  /* WhatsApp button */
+  #shareBtn,
+  .whatsapp-btn,
+  a[href*="wa.me"],
+  a[href*="whatsapp"] {
+    width: auto;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 25px;
+  }
 }
 
 @media (max-width: 600px) {
