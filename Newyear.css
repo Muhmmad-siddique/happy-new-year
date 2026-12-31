@@ -212,10 +212,10 @@ h1 {
     border: none;
     cursor: pointer;
     font-size: 15px;
-    padding: 14px 34px;
+    padding: 12px 24px;
     border-radius: 30px;
     font-weight: 600;
-    background: #25D366;
+    background: green;
     color: white;
 
     
@@ -225,7 +225,7 @@ h1 {
 }
 
 .whatsapp-btn:hover {
-    background: #128C7E;
+    background: green;
     transform: scale(1.05);
 }
 /* ===== Mobile Responsive Fix ===== */
