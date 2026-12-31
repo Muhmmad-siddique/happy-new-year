@@ -212,6 +212,72 @@ h1 {
     background: #128C7E;
     transform: scale(1.05);
 }
+/* ===== Mobile Responsive Fix ===== */
+* { box-sizing: border-box; }
+
+html, body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+nav, header {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  text-align: center;
+}
+
+/* Footer hamesha neeche nazar aye */
+footer {
+  margin-top: auto;
+  width: 100%;
+  position: relative;
+  text-align: center;
+  padding: 20px 16px 28px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 34px; line-height: 1.2; padding: 0 12px; }
+
+  /* Timer ke 4 dabay ek hi line me, barabar size ke */
+  .timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 94%;
+    max-width: 430px;
+    margin: 0 auto;
+  }
+
+  .box {
+    min-width: 0;
+    padding: 12px 4px;
+  }
+
+  .box span, .box div { font-size: 26px; }
+
+  /* MINUTES / SECONDS bahar nahi niklen ge */
+  .box small, .box p {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .magic { font-size: 16px; padding: 0 18px; }
+  #shareBtn { width: 90%; }
+}
 /*
 #shareBtn{
     margin-top: 10px;
