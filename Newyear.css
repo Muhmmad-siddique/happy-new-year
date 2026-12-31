@@ -168,7 +168,7 @@ h1 {
 }
 
 .btn {
-    /*margin-top: 40px;
+    margin-top: 40px;
     border: none;
     cursor: pointer;
     font-size: 15px;
@@ -176,10 +176,7 @@ h1 {
     border-radius: 30px;
     color: #3a2a05;
     font-weight: 600;
-    background: linear-gradient(#ffe9a8, #e8c476);*/
-    margin: 15px 0 30px;
-    color: #d9d9d9;
-    font-weight: 300;
+    background: linear-gradient(#ffe9a8, #e8c476);
 
 
 }
@@ -211,9 +208,17 @@ h1 {
     border-radius: 30px;
     font-weight: bold;
     transition: 0.3s;*/
-    margin: 15px 0 30px;
-    color: #d9d9d9;
-    font-weight: 300;
+    margin-top: 40px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 14px 34px;
+    border-radius: 30px;
+    color: #3a2a05;
+    font-weight: 600;
+    background: linear-gradient(#ffe9a8, #e8c476);
+    
+    
 
  
 }
@@ -267,20 +272,6 @@ footer {
     margin: 6px 0;
   }
 
-  h1 { font-size: 30px; }
-
-  /* WhatsApp button */
-  #shareBtn,
-  .whatsapp-btn,
-  a[href*="wa.me"],
-  a[href*="whatsapp"] {
-    width: auto;
-    padding: 10px 20px;
-    font-size: 14px;
-    border-radius: 25px;
-  }
-}
-
 @media (max-width: 600px) {
   h1 { font-size: 34px; line-height: 1.2; padding: 0 12px; }
 
@@ -310,22 +301,6 @@ footer {
   .magic { font-size: 16px; padding: 0 18px; }
   #shareBtn { width: 90%; }
 }
-/*
-#shareBtn{
-    margin-top: 10px;
-    padding: 8px 20px;
-    font-size: 18px;
-    border: none;
-    border-radius: 50px;
-    background: #25D366;
-    color: white;
-    cursor: pointer;
-}
-
-#shareBtn:hover{
-    background: #1eb856;
-
-}*/
 
 
 
