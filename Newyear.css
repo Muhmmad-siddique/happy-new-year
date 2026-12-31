@@ -168,7 +168,7 @@ h1 {
 }
 
 .btn {
-    margin-top: 40px;
+    /*margin-top: 40px;
     border: none;
     cursor: pointer;
     font-size: 15px;
@@ -176,7 +176,12 @@ h1 {
     border-radius: 30px;
     color: #3a2a05;
     font-weight: 600;
-    background: linear-gradient(#ffe9a8, #e8c476);
+    background: linear-gradient(#ffe9a8, #e8c476);*/
+    margin: 15px 0 30px;
+    color: #d9d9d9;
+    font-weight: 300;
+
+
 }
 
 .btn:hover {
@@ -198,14 +203,19 @@ h1 {
     pointer-events: none;
 }
 .whatsapp-btn {
-    display: inline-block;
+   /* display: inline-block;
     background: #25D366;
     color: white;
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 30px;
     font-weight: bold;
-    transition: 0.3s;
+    transition: 0.3s;*/
+    margin: 15px 0 30px;
+    color: #d9d9d9;
+    font-weight: 300;
+
+ 
 }
 
 .whatsapp-btn:hover {
